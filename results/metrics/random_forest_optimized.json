@@ -1,0 +1,19 @@
+{
+    "model": "Random Forest Optimized",
+    "dataset": "validation",
+    "accuracy": 0.9313321955626945,
+    "precision": 0.9082930677447983,
+    "recall": 0.9546066949943,
+    "f1_score": 0.9308741788782213,
+    "false_positives": 930,
+    "false_negatives": 438,
+    "best_cv_f1": 0.926490721115013,
+    "optimization_time": 44.00592887494713,
+    "best_parameters": {
+        "n_estimators": 150,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt",
+        "max_depth": null,
+        "class_weight": null
+    }
+}

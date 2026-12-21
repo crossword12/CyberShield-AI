@@ -1,0 +1,13 @@
+{
+    "detector": "Authentication SOAR",
+    "dataset": "Red Team",
+    "samples": 100,
+    "accuracy": 0.75,
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1_score": 0.6666666666666666,
+    "true_positives": 25,
+    "true_negatives": 50,
+    "false_positives": 25,
+    "false_negatives": 0
+}

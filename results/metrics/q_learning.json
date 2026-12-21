@@ -1,0 +1,6 @@
+{
+    "training_episodes": 20000,
+    "evaluation_episodes": 2000,
+    "q_learning_mean_reward": 1.523,
+    "baseline_mean_reward": 1.287
+}

@@ -1,0 +1,9 @@
+{
+    "method": "Feature ablation",
+    "excluded_features": [
+        "djit",
+        "sjit"
+    ],
+    "threshold": 0.45142657180120743,
+    "dataset": "validation"
+}

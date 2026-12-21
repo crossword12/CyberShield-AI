@@ -1,0 +1,61 @@
+﻿scenario,session_id,prediction,suspicion_score,priority,recommendation,explanation
+authentication,SESSION-074,Suspect,100.0,Elevee,Examiner rapidement la session,Tentatives echouees (8.000) > 4.500
+authentication,SESSION-037,Suspect,100.0,Elevee,Examiner rapidement la session,Tentatives echouees (8.000) > 4.500
+authentication,SESSION-004,Normal,0.0,Faible,Conserver la session pour le suivi,Tentatives echouees (1.000) <= 4.500 ; Tentatives echouees (1.000) <= 2.500
+authentication,SESSION-067,Suspect,68.42,Moyenne,Approfondir l'analyse des observations,Tentatives echouees (3.000) <= 4.500 ; Tentatives echouees (3.000) > 2.500 ; Duree de la session (43.000) <= 127.000
+authentication,SESSION-032,Normal,0.0,Faible,Conserver la session pour le suivi,Tentatives echouees (2.000) <= 4.500 ; Tentatives echouees (2.000) <= 2.500
+authentication,SESSION-060,Normal,0.0,Faible,Conserver la session pour le suivi,Tentatives echouees (4.000) <= 4.500 ; Tentatives echouees (4.000) > 2.500 ; Duree de la session (150.000) > 127.000
+authentication,SESSION-002,Normal,0.0,Faible,Conserver la session pour le suivi,Tentatives echouees (3.000) <= 4.500 ; Tentatives echouees (3.000) > 2.500 ; Duree de la session (177.000) > 127.000
+authentication,SESSION-079,Suspect,100.0,Elevee,Examiner rapidement la session,Tentatives echouees (8.000) > 4.500
+authentication,SESSION-028,Normal,0.0,Faible,Conserver la session pour le suivi,Tentatives echouees (0.000) <= 4.500 ; Tentatives echouees (0.000) <= 2.500
+authentication,SESSION-055,Normal,0.0,Faible,Conserver la session pour le suivi,Tentatives echouees (1.000) <= 4.500 ; Tentatives echouees (1.000) <= 2.500
+authentication,SESSION-095,Normal,0.0,Faible,Conserver la session pour le suivi,Tentatives echouees (1.000) <= 4.500 ; Tentatives echouees (1.000) <= 2.500
+authentication,SESSION-030,Normal,0.0,Faible,Conserver la session pour le suivi,Tentatives echouees (0.000) <= 4.500 ; Tentatives echouees (0.000) <= 2.500
+authentication,SESSION-063,Normal,0.0,Faible,Conserver la session pour le suivi,Tentatives echouees (3.000) <= 4.500 ; Tentatives echouees (3.000) > 2.500 ; Duree de la session (263.000) > 127.000
+authentication,SESSION-087,Normal,0.0,Faible,Conserver la session pour le suivi,Tentatives echouees (1.000) <= 4.500 ; Tentatives echouees (1.000) <= 2.500
+authentication,SESSION-064,Normal,0.0,Faible,Conserver la session pour le suivi,Tentatives echouees (4.000) <= 4.500 ; Tentatives echouees (4.000) > 2.500 ; Duree de la session (195.000) > 127.000
+authentication,SESSION-017,Normal,0.0,Faible,Conserver la session pour le suivi,Tentatives echouees (0.000) <= 4.500 ; Tentatives echouees (0.000) <= 2.500
+authentication,SESSION-048,Normal,0.0,Faible,Conserver la session pour le suivi,Tentatives echouees (4.000) <= 4.500 ; Tentatives echouees (4.000) > 2.500 ; Duree de la session (144.000) > 127.000
+authentication,SESSION-077,Suspect,68.42,Moyenne,Approfondir l'analyse des observations,Tentatives echouees (4.000) <= 4.500 ; Tentatives echouees (4.000) > 2.500 ; Duree de la session (120.000) <= 127.000
+authentication,SESSION-035,Normal,0.0,Faible,Conserver la session pour le suivi,Tentatives echouees (3.000) <= 4.500 ; Tentatives echouees (3.000) > 2.500 ; Duree de la session (166.000) > 127.000
+authentication,SESSION-090,Normal,0.0,Faible,Conserver la session pour le suivi,Tentatives echouees (0.000) <= 4.500 ; Tentatives echouees (0.000) <= 2.500
+authentication,SESSION-072,Suspect,100.0,Elevee,Examiner rapidement la session,Tentatives echouees (10.000) > 4.500
+authentication,SESSION-043,Normal,0.0,Faible,Conserver la session pour le suivi,Tentatives echouees (4.000) <= 4.500 ; Tentatives echouees (4.000) > 2.500 ; Duree de la session (174.000) > 127.000
+authentication,SESSION-073,Normal,0.0,Faible,Conserver la session pour le suivi,Tentatives echouees (1.000) <= 4.500 ; Tentatives echouees (1.000) <= 2.500
+authentication,SESSION-014,Normal,0.0,Faible,Conserver la session pour le suivi,Tentatives echouees (0.000) <= 4.500 ; Tentatives echouees (0.000) <= 2.500
+authentication,SESSION-033,Normal,0.0,Faible,Conserver la session pour le suivi,Tentatives echouees (1.000) <= 4.500 ; Tentatives echouees (1.000) <= 2.500
+authentication,SESSION-094,Normal,0.0,Faible,Conserver la session pour le suivi,Tentatives echouees (0.000) <= 4.500 ; Tentatives echouees (0.000) <= 2.500
+authentication,SESSION-040,Normal,0.0,Faible,Conserver la session pour le suivi,Tentatives echouees (1.000) <= 4.500 ; Tentatives echouees (1.000) <= 2.500
+authentication,SESSION-078,Normal,0.0,Faible,Conserver la session pour le suivi,Tentatives echouees (3.000) <= 4.500 ; Tentatives echouees (3.000) > 2.500 ; Duree de la session (132.000) > 127.000
+authentication,SESSION-091,Suspect,68.42,Moyenne,Approfondir l'analyse des observations,Tentatives echouees (4.000) <= 4.500 ; Tentatives echouees (4.000) > 2.500 ; Duree de la session (49.000) <= 127.000
+authentication,SESSION-085,Suspect,100.0,Elevee,Examiner rapidement la session,Tentatives echouees (7.000) > 4.500
+dns,NET-072,Suspect,100.0,Elevee,Examiner rapidement la session,Requetes DNS (15.000) > 9.000
+dns,NET-003,Suspect,100.0,Elevee,Examiner rapidement la session,Requetes DNS (10.000) > 9.000
+dns,NET-012,Normal,0.0,Faible,Conserver la session pour le suivi,Requetes DNS (2.000) <= 9.000 ; Taille moyenne des paquets (99.500) > 94.278
+dns,NET-065,Suspect,87.08,Elevee,Examiner rapidement la session,Requetes DNS (7.000) <= 9.000 ; Taille moyenne des paquets (86.375) <= 94.278 ; Requetes DNS (7.000) > 5.500
+dns,NET-004,Suspect,87.08,Elevee,Examiner rapidement la session,Requetes DNS (6.000) <= 9.000 ; Taille moyenne des paquets (93.667) <= 94.278 ; Requetes DNS (6.000) > 5.500
+dns,NET-063,Normal,0.0,Faible,Conserver la session pour le suivi,Requetes DNS (2.000) <= 9.000 ; Taille moyenne des paquets (100.250) > 94.278
+dns,NET-011,Normal,0.0,Faible,Conserver la session pour le suivi,Requetes DNS (8.000) <= 9.000 ; Taille moyenne des paquets (98.933) > 94.278
+dns,NET-076,Suspect,100.0,Elevee,Examiner rapidement la session,Requetes DNS (16.000) > 9.000
+dns,NET-035,Normal,0.0,Faible,Conserver la session pour le suivi,Requetes DNS (3.000) <= 9.000 ; Taille moyenne des paquets (101.000) > 94.278
+dns,NET-059,Normal,0.0,Faible,Conserver la session pour le suivi,Requetes DNS (7.000) <= 9.000 ; Taille moyenne des paquets (99.308) > 94.278
+dns,NET-095,Normal,0.0,Faible,Conserver la session pour le suivi,Requetes DNS (8.000) <= 9.000 ; Taille moyenne des paquets (99.333) > 94.278
+dns,NET-036,Normal,0.0,Faible,Conserver la session pour le suivi,Requetes DNS (5.000) <= 9.000 ; Taille moyenne des paquets (95.125) > 94.278
+dns,NET-068,Normal,0.0,Faible,Conserver la session pour le suivi,Requetes DNS (8.000) <= 9.000 ; Taille moyenne des paquets (96.154) > 94.278
+dns,NET-089,Normal,0.0,Faible,Conserver la session pour le suivi,Requetes DNS (4.000) <= 9.000 ; Taille moyenne des paquets (97.857) > 94.278
+dns,NET-007,Normal,0.0,Faible,Conserver la session pour le suivi,Requetes DNS (4.000) <= 9.000 ; Taille moyenne des paquets (88.800) <= 94.278 ; Requetes DNS (4.000) <= 5.500
+dns,NET-028,Normal,0.0,Faible,Conserver la session pour le suivi,Requetes DNS (2.000) <= 9.000 ; Taille moyenne des paquets (94.667) > 94.278
+dns,NET-053,Suspect,87.08,Elevee,Examiner rapidement la session,Requetes DNS (6.000) <= 9.000 ; Taille moyenne des paquets (94.111) <= 94.278 ; Requetes DNS (6.000) > 5.500
+dns,NET-008,Normal,0.0,Faible,Conserver la session pour le suivi,Requetes DNS (6.000) <= 9.000 ; Taille moyenne des paquets (100.250) > 94.278
+dns,NET-042,Normal,0.0,Faible,Conserver la session pour le suivi,Requetes DNS (3.000) <= 9.000 ; Taille moyenne des paquets (101.000) > 94.278
+dns,NET-090,Normal,0.0,Faible,Conserver la session pour le suivi,Requetes DNS (2.000) <= 9.000 ; Taille moyenne des paquets (81.500) <= 94.278 ; Requetes DNS (2.000) <= 5.500
+dns,NET-069,Suspect,100.0,Elevee,Examiner rapidement la session,Requetes DNS (10.000) > 9.000
+dns,NET-048,Normal,0.0,Faible,Conserver la session pour le suivi,Requetes DNS (8.000) <= 9.000 ; Taille moyenne des paquets (97.786) > 94.278
+dns,NET-077,Normal,0.0,Faible,Conserver la session pour le suivi,Requetes DNS (5.000) <= 9.000 ; Taille moyenne des paquets (92.286) <= 94.278 ; Requetes DNS (5.000) <= 5.500
+dns,NET-022,Normal,0.0,Faible,Conserver la session pour le suivi,Requetes DNS (6.000) <= 9.000 ; Taille moyenne des paquets (99.000) > 94.278
+dns,NET-040,Normal,0.0,Faible,Conserver la session pour le suivi,Requetes DNS (2.000) <= 9.000 ; Taille moyenne des paquets (100.250) > 94.278
+dns,NET-094,Normal,0.0,Faible,Conserver la session pour le suivi,Requetes DNS (7.000) <= 9.000 ; Taille moyenne des paquets (100.143) > 94.278
+dns,NET-045,Normal,0.0,Faible,Conserver la session pour le suivi,Requetes DNS (5.000) <= 9.000 ; Taille moyenne des paquets (95.875) > 94.278
+dns,NET-081,Normal,0.0,Faible,Conserver la session pour le suivi,Requetes DNS (3.000) <= 9.000 ; Taille moyenne des paquets (96.600) > 94.278
+dns,NET-088,Normal,0.0,Faible,Conserver la session pour le suivi,Requetes DNS (7.000) <= 9.000 ; Taille moyenne des paquets (95.818) > 94.278
+dns,NET-084,Suspect,100.0,Elevee,Examiner rapidement la session,Requetes DNS (13.000) > 9.000

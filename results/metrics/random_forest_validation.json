@@ -1,0 +1,11 @@
+{
+    "model": "Random Forest",
+    "dataset": "validation",
+    "accuracy": 0.9297259311314126,
+    "precision": 0.9033740831295843,
+    "recall": 0.9573012747434967,
+    "f1_score": 0.9295562040857401,
+    "false_positives": 988,
+    "false_negatives": 412,
+    "training_time": 2.1097736669471487
+}
