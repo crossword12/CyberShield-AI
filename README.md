@@ -143,7 +143,7 @@ Après 20 000 épisodes d'entraînement en simulation :
 
     python -m pytest -v
 
-Résultat final : 27 tests réussis sur 27.
+Résultat final : 35 tests réussis sur 35 (27 Blue Team et 8 Red Team).
 
 Les tests couvrent les playbooks, la validation des entrées,
 la gestion des événements DNS et le journal d'audit.
@@ -162,3 +162,89 @@ les attaques adversariales.
 
 Les résultats obtenus en laboratoire ne garantissent pas
 des performances identiques dans un environnement de production.
+
+
+## Reproductibilité des expérimentations
+
+Les commandes suivantes sont à exécuter depuis la racine du dépôt,
+dans un environnement Python 3.11 avec les dépendances installées.
+
+### 1. Préparation des données UNSW-NB15
+
+Récupérer les fichiers originaux UNSW-NB15 depuis leur source officielle
+et les placer dans data/raw/ :
+
+- UNSW_NB15_training-set.csv
+- UNSW_NB15_testing-set.csv
+
+```bash
+mkdir -p data/raw data/processed
+
+python blue_team/preprocessing/clean_data.py
+python blue_team/preprocessing/split_data.py
+python blue_team/preprocessing/preprocess_data.py
+```
+
+La séparation entraînement/validation est stratifiée,
+avec une graine aléatoire fixée à 42.
+
+### 2. Modèles Blue Team
+
+Les modèles entraînés ne sont pas versionnés dans Git.
+Ils peuvent être récupérés séparément auprès de l'équipe ou
+régénérés avec les scripts disponibles dans blue_team/models/
+et robustness/train_defended_rf.py.
+
+Pour reproduire la démonstration avec les modèles originaux,
+restaurer les artefacts dans blue_team/models/.
+
+La version utilisée de scikit-learn est 1.9.1.
+
+### 3. Assistant Red Team
+
+Les traces synthétiques sont disponibles dans data/red_team/.
+
+Les deux modèles de l'assistant peuvent être régénérés avec :
+
+```bash
+python red_team/assistant/train_models.py
+```
+
+Les modèles sont enregistrés dans red_team/assistant/models/.
+
+### 4. Perturbations de validation
+
+```bash
+mkdir -p robustness/blue_team_reference/data/processed
+
+cp data/processed/validation.csv robustness/blue_team_reference/data/processed/
+
+python robustness/red_team/generate_perturbations.py
+
+mkdir -p data/red_team/robustness
+
+cp robustness/red_team/validation_variants/validation_*.csv data/red_team/robustness/
+```
+
+Les variantes sont générées avec une graine fixée à 42,
+en préservant les étiquettes et les autres caractéristiques.
+
+### 5. Validation du projet intégré
+
+```bash
+python -m pytest -v
+```
+
+Résultat constaté après intégration :
+
+- Blue Team : 27/27
+- Red Team : 8/8
+- Total : 35/35
+
+### 6. Lancement de la démonstration
+
+```bash
+streamlit run dashboard/app.py
+```
+
+Les réponses SOAR restent simulées et soumises à validation humaine.

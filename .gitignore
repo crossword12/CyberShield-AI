@@ -25,3 +25,9 @@ data/red_team/final_results/test_variants/
 *.sqlite3
 .env.*
 !.env.example
+
+# Artefacts locaux Red Team
+robustness/blue_team_reference/
+robustness/red_team/validation_variants/
+robustness/red_team/test_variants/
+red_team/assistant/models/
