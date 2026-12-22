@@ -15,6 +15,10 @@ l'évaluation adversariale et l'orchestration de réponses simulées.
 Le projet repose sur une collaboration entre une Red Team et une
 Blue Team dans un environnement de laboratoire autorisé.
 
+## Aperçu de CyberShield AI
+
+![Tableau de bord CyberShield AI](screenshots/interface_vue_globale.png)
+
 ## Fonctionnalités
 
 - Détection d'intrusions réseau par apprentissage automatique.
@@ -50,6 +54,10 @@ Blue Team dans un environnement de laboratoire autorisé.
     |   |-- models/
     |   |-- evaluation/
     |   `-- reinforcement_learning/
+    |-- red_team/
+    |   |-- scenarios/
+    |   |-- assistant/
+    |   `-- tensorflow_demo/
     |-- dashboard/
     |-- data/
     |-- docs/
